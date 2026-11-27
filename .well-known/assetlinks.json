@@ -1,8 +1,1 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.ncomaa.twa",
-        "sha256_cert_fingerprints": ["7B:97:1F:49:8B:0F:F8:E9:F5:71:2D:21:AD:F9:C5:8C:C3:5A:7C:F7:50:3C:C6:F8:42:05:35:16:7D:F9:C5:11"]
-      }
-    }]
+[{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"io.github.ncomaa.twa","sha256_cert_fingerprints":["7B:97:1F:49:8B:0F:F8:E9:F5:71:2D:21:AD:F9:C5:8C:C3:5A:7C:F7:50:3C:C6:F8:42:05:35:16:7D:F9:C5:11"]}}]
